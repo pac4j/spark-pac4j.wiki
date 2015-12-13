@@ -1,3 +1,5 @@
+See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
+
 **Versions 1.0.1, 1.0.2 & 1.0.3**:
 - Fix bugs on SAML support
 
