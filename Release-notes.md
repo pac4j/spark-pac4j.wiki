@@ -1,5 +1,18 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
+**Version 1.1.0 (based on pac4j v1.8.2)**:
+- REST support (basic auth, header, request parameter, IP)
+- New authentication mechanisms (LDAP, JWT, SQL, MongoDB, Stormpath)
+- Authorizations: IP check, HTTP method check, profile type verification, Spring Security like security filters (cache control, Xframe), CSRF protection...
+- Application logout support
+- A specific client can be dynamically selected for authentication
+- Path exclusions support
+- New AnonymousClient for advanced use cases
+- Updated OAuth, CAS, SAML and OpenID Connect supports
+- New session store mechanism
+- Customizable callback urls
+- Upgrade to Java 8
+
 **Versions 1.0.1, 1.0.2 & 1.0.3**:
 - Fix bugs on SAML support
 
