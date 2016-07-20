@@ -1,6 +1,13 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
-**Version 1.1.0 (based on pac4j v1.8.2)**:
+**Version 1.2.0:**
+- Upgrade to pac4j v1.9.1 and Spark Java 2.5
+- Multi-profiles support
+- Protection against "session fixation" attacks
+- `RequiresAuthenticationFilter` becomes `SecurityFilter`
+- Updated algorithm for the application logout
+
+**Version 1.1.0 (based on pac4j v1.8.x)**:
 - REST support (basic auth, header, request parameter, IP)
 - New authentication mechanisms (LDAP, JWT, SQL, MongoDB, Stormpath)
 - Authorizations: IP check, HTTP method check, profile type verification, Spring Security like security filters (cache control, Xframe), CSRF protection...
