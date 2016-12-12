@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 1.2.3:**
+- Fix a security flaw on indirect client redirection
+
 **Version 1.2.2:**
 - Upgrade to pac4j v1.9.4 (security fix)
 
