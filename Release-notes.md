@@ -2,6 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 1.3.0:**
 - Always halt if the access is not granted in the `SecurityFilter`
+- Use `context.getSparkResponse().body()` instead of `context.getBody()`
 
 **Version 1.2.3:**
 - Fix a security flaw on indirect client redirection
