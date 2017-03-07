@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.0.0:**
+- Upgrade to pac4j v2
+- The `ApplicationLogoutRoute` has been renamed as `LogoutRoute` with more options
+
 **Version 1.3.0:**
 - Always halt if the access is not granted in the `SecurityFilter`
 - Use `context.getSparkResponse().body()` instead of `context.getBody()`
