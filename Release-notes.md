@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.1.0:**
+- Extended DefaultHttpActionAdapter for supporting individual/multiple services
+- Upgrade to pac4j v2.1
+
 **Version 2.0.0:**
 - Upgrade to pac4j v2
 - The `ApplicationLogoutRoute` has been renamed as `LogoutRoute` with more options
