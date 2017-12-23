@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.2.0:**
+- Upgrade to Sparkjava v2.7.1
+- Upgrade to pac4j v2.2.1
+
 **Version 2.1.0:**
 - Extended DefaultHttpActionAdapter for supporting individual/multiple services
 - Upgrade to pac4j v2.1
