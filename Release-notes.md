@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.3.0:**
+- Internally refactored the `SecurityFilter`
+
 **Version 2.2.0:**
 - Upgrade to Sparkjava v2.7.1
 - Upgrade to pac4j v2.2.1
