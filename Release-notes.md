@@ -2,7 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 3.0.0:**
 - Upgrade to Sparkjava v2.7.2
-- Upgrade to pac4j v3
+- Upgrade to pac4j v3.2
 
 **Version 2.3.0:**
 - Internally refactored the `SecurityFilter`
