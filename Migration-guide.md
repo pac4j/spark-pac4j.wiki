@@ -1,3 +1,9 @@
+### 3.x -> 4.x
+
+Version 4.x of pac4j is now required.
+
+The `DefaultHttpActionAdapter` has been renamed as `SparkHttpActionAdapter` and a default instance is available via `SparkHttpActionAdapter.INSTANCE`.
+
 ### 2.0 -> 3.x
 
 Version 3.x of pac4j is now required.
