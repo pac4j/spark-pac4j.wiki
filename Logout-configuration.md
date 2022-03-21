@@ -7,3 +7,5 @@ Example:
 ```java
 get("/logout", new LogoutRoute(config, "/?defaulturlafterlogout"));
 ```
+
+The default internal components of the `LogoutRoute` are: `JEESessionStore.INSTANCE`, `SparkHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `SparkContextFactory.INSTANCE`.
