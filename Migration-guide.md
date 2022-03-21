@@ -1,3 +1,11 @@
+### -> 5.x
+
+Version 5.x of pac4j is now required. JDK 11 is required too.
+
+The `multiProfile` and `saveInSession` options are now removed from the filters/routes and handled at the `Client` level.
+
+The `pac4j-javaee` artifact is pulled instead of the `pac4j-core` artifact: JEE components are now in the `org.pac4j.jee` package.
+
 ### 3.x -> 4.x
 
 Version 4.x of pac4j is now required.
