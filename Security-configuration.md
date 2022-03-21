@@ -1,8 +1,8 @@
-You need to define the authentication mechanisms (`Client`) and authorization checks (`Authorizer`) you want.
+You need to define the security configuration (authentication and authorization mechanisms) in a `Config` component.
 
-The configuration (`org.pac4j.core.config.Config`) contains all the clients and authorizers required by the application to handle security.
+**>> Read the [documentation](https://www.pac4j.org/docs/config.html) of the `Config` component**.
 
-It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`) for example:
+It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
 
 ```java
 public class DemoConfigFactory implements ConfigFactory {
@@ -27,36 +27,16 @@ public class DemoConfigFactory implements ConfigFactory {
         final OidcClient oidcClient = new OidcClient(oidcConfiguration);
         oidcClient.setAuthorizationGenerator((ctx, profile) -> { profile.addRole("ROLE_ADMIN"); return profile; });
 
-        final SAML2Configuration cfg = new SAML2Configuration("resource:samlKeystore.jks", "pac4j-demo-passwd",
-                                                "pac4j-demo-passwd", "resource:metadata-okta.xml");
-        cfg.setMaximumAuthenticationLifetime(3600);
-        cfg.setServiceProviderEntityId("http://localhost:8080/callback?client_name=SAML2Client");
-        cfg.setServiceProviderMetadataPath("sp-metadata.xml");
-        final SAML2Client saml2Client = new SAML2Client(cfg);
-
         final FacebookClient facebookClient = new FacebookClient("145278422258960", "be21409ba8f39b5dae2a7de525484da8");
-        final TwitterClient twitterClient = new TwitterClient("CoxUiYwQOSFDReZYdjigBA", "2kAzunH5Btc4gRSaMr7D7MkyoJ5u1VzbOOzE8rBofs");
         
         final FormClient formClient = new FormClient("http://localhost:8080/loginForm", new SimpleTestUsernamePasswordAuthenticator());
-        final IndirectBasicAuthClient indirectBasicAuthClient = new IndirectBasicAuthClient(new SimpleTestUsernamePasswordAuthenticator());
 
         final CasConfiguration casConfiguration = new CasConfiguration("https://casserverpac4j.herokuapp.com/login");
         final CasClient casClient = new CasClient(casConfiguration);
 
-        ParameterClient parameterClient = new ParameterClient("token", new JwtAuthenticator(new SecretSignatureConfiguration(salt)));
-        parameterClient.setSupportGetRequest(true);
-        parameterClient.setSupportPostRequest(false);
-
         final DirectBasicAuthClient directBasicAuthClient = new DirectBasicAuthClient(new SimpleTestUsernamePasswordAuthenticator());
 
-        final HeaderClient headerClient = new HeaderClient("Authorization", (credentials, ctx) -> {
-            final String token = ((TokenCredentials) credentials).getToken();
-            if (CommonHelper.isNotBlank(token)) {
-                final CommonProfile profile = new CommonProfile();
-                profile.setId(token);
-                credentials.setUserProfile(profile);
-            }
-        });
+...
 
         final Clients clients = new Clients("http://localhost:8080/callback", oidcClient, saml2Client, facebookClient,
                 twitterClient, formClient, indirectBasicAuthClient, casClient, parameterClient, directBasicAuthClient, new AnonymousClient(),
@@ -72,6 +52,4 @@ public class DemoConfigFactory implements ConfigFactory {
 }
 ```
 
-`http://localhost:8080/callback` is the url of the callback endpoint, which is only necessary for indirect clients.
-
-Notice that you can define specific [matchers](http://www.pac4j.org/docs/matchers.html) via the `addMatcher(name, Matcher)` method.
+See a [full example here](https://github.com/pac4j/spark-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/spark/DemoConfigFactory.java).
