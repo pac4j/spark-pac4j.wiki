@@ -8,4 +8,4 @@ For example:
 before("/facebook", new SecurityFilter(config, "FacebookClient"));
 ```
 
-The default internal components of the `SecurityFilter` are: `JEESessionStore.INSTANCE`, `SparkHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `SparkContextFactory.INSTANCE`.
+The default internal components of the `SecurityFilter` are: `JEESessionStoreFactory.INSTANCE`, `SparkHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `SparkContextFactory.INSTANCE`.

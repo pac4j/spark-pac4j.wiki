@@ -10,4 +10,4 @@ get("/callback", callback);
 post("/callback", callback);
 ```
 
-The default internal components of the `CallbackRoute` are: `JEESessionStore.INSTANCE`, `SparkHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `SparkContextFactory.INSTANCE`.
+The default internal components of the `CallbackRoute` are: `JEESessionStoreFactory.INSTANCE`, `SparkHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `SparkContextFactory.INSTANCE`.
