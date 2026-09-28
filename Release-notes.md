@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 6.0.1:**
+- Security hardening: the `SecurityFilter` now explicitly halts the request processing whenever access is not granted (including redirections to the identity provider)
+- Upgrade to pac4j v6.5.8
+
 **Version 6.0.0:**
 - Upgrade to pac4j v6
 
